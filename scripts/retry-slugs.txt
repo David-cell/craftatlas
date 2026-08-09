@@ -1,0 +1,64 @@
+ou-embroidery|瓯绣|Wenzhou Embroidery
+madiba-shirt|马达巴衬衫|South African Madiba Shirt
+senegal-print|塞内加尔印染|Senegalese Wax Print
+myanmar-longyi|缅甸筒裙|Myanmar Longyi Sarong
+thai-matmi|泰国棉米织|Thai Mat Mi Ikat Silk
+russian-vologda|沃洛格达蕾丝|Russian Vologda Lace
+chinese-embroidered|中式盘扣|Chinese Frog Button (Pan Kou)
+jingdezhen-qinghua|景德镇青花瓷|Jingdezhen Blue and White Porcelain
+arita-yaki|有田烧|Arita Ware (Hizen)
+manises-faience|马尼塞斯彩陶|Manises Lusterware Faience
+vietri-sul-mare|维特里彩陶|Vietri sul Mare Ceramics
+raquira|拉克伊朗彩陶|Raquira Ceramics
+foshan-qingbai|潮州枫溪瓷|Chaozhou Fengxi (Foshan) Ceramics
+singburi-earthenware|宋加洛窑（素可泰）|Singburi / Sukhothai Ceramics
+kutchi-ceramics|库奇陶瓷|Kutchi (Kutch) Ceramics
+hangzhou-copper|杭州铜雕技艺|Hangzhou Copper Carving
+wuhu-iron-painting|芜湖铁画锻制|Wuhu Iron Painting
+mexican-silver|墨西哥塔斯科银器|Mexican Taxco Silverware
+toledo-damascening|托莱多镶金镶嵌|Toledan Damascening
+cloisonne-beijing|北京景泰蓝|Beijing Cloisonné
+benin-bronze|贝宁青铜器铸造|Benin Bronze Casting
+thai-silver|泰国清迈银器|Chiang Mai Silverware
+chinese-timber-bridge|木拱桥营造|Chinese Timber Arch Bridge
+chinese-dougong|斗拱工艺|Dougong Bracket Craft
+chinese-mortise-tenon|中国传统榫卯结构|Chinese Mortise and Tenon
+acoustic-guitar-making|钢弦吉他制作|Martin Acoustic Guitar Making
+thonet-bentwood|托耐特曲木工艺|Thonet Bentwood Craft
+korean-leather-craft|韩式皮革工艺|Korean Traditional Leather Craft
+mongolian-horse-gear-making|蒙古族马具制作技艺|Mongolian Horse Gear Making Craft
+nordic-leather-craft-sami|北欧萨米族皮革工艺|Nordic Sami Leather Craft
+chinese-leather-tie-dye|扎染皮革|Leather Tie-Dye Craft
+madagascar-raffia-weaving|马达加斯加拉菲草编|Madagascar Raffia Weaving
+corn-husk-weaving|玉米皮编|Corn Husk Weaving
+fiber-wall-tapestry|纤维壁毯|Fiber Wall Tapestry
+wajima-nuri|日本轮岛涂|Japanese Wajima-nuri Lacquerware
+japan-maki-e|日本蒔绘漆器|Japanese Maki-e Lacquerware
+zulu-beadwork-glass|祖鲁珠饰玻璃|Zulu Glass Beadwork
+chasing-engraving-india|印度雕花錾刻|Indian chased & engraved gold
+colombian-emerald|哥伦比亚祖母绿镶嵌|Colombian Emerald Setting (Muzo)
+hair-jewelry-creolin|发丝编织首饰|Hair-weaving Jewelry (Victorian Hair Art)
+jiuqu-making|酒曲制作|Chinese Jiuqu Making
+jiaozi-making|饺子制作|Jiaozi Making
+suona-making|唢呐制作|Suona Making
+dizi-xiao-making|笛箫制作|Dizi and Xiao Making
+russian-ural-gems|乌拉尔宝石切磨与雕刻|Ural Gem Cutting & Mineral Art
+tibetan-silver|藏银|Tibetan Silver Jewelry
+china-pi-pi-lacquer|犀皮漆/菠萝漆|Chinese PiPi Lacquer (Pineapple Lacquer)
+fuzhou-bodiless-lacquer|福州脱胎漆器|Fuzhou Bodiless Lacquerware
+fuzhou-gold-tracing-lacquer|福州彩绘描金漆器|Fuzhou Gold-Tracing Painted Lacquerware
+chengdu-carved-inlaid-color|成都雕嵌填彩|Chengdu Carved Inlaid Color Lacquerware
+ghana-kente-weaving|肯特布编织|Ghana Kente Cloth Weaving
+russian-leather-craft|俄罗斯皮革工艺|Russian Traditional Leather Craft
+western-saddle-making|西部马鞍制作|Western Saddle Making Tradition
+buddhist-statue-carving|金漆木雕佛像|Buddhist Wood Carving & Lacquer
+japanese-shippo|日本七宝烧|Japanese Cloisonné (Shippō)
+jingdezhen-youseyu|景德镇颜色釉瓷|Jingdezhen Color Glaze Porcelain
+yaozhouyao-carved|耀州窑青瓷刻花|Yaozhou Ware Carved Celadon
+dehua-white|德化白瓷|Dehua Blanc de Chine
+li-barkcloth|黎族树皮布|Li Barkcloth (China)
+kyoto-yuzen|友禅染|Kyoto Yuzen Dyeing
+hakata-ori|博多织|Hakata-ori Brocade
+tie-dyeing|扎染|Tie-dyeing (Bandhnu)
+wayuu-mochila|瓦尤编织袋|Wayuu Mochila Bag
+peruvian-andean-weaving|秘鲁安第斯编织|Peruvian Andean Weaving
